@@ -1,4 +1,5 @@
 import { useState } from "react";
+import tvsLogo from "@/assets/tvs-logo.png";
 import { Phone, ChevronDown, MapPin, Shield } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -84,9 +85,7 @@ const Index = () => {
       <header className="bg-card border-b border-border sticky top-0 z-40">
         <div className="container py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-tvs-blue rounded-lg flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-sm">TVS</span>
-            </div>
+            <img src={tvsLogo} alt="TVS Logo" className="h-8 w-auto" />
             <div>
               <h1 className="font-bold text-foreground text-sm">TVS Hojai, M/s S.D Auto</h1>
               <p className="text-xs text-muted-foreground">Authorized Dealer</p>
@@ -280,9 +279,12 @@ const Index = () => {
             >
               Privacy Policy
             </a>
-            <p className="text-xs text-muted-foreground">
-              © TVS Hojai, M/s S.D Auto. All rights reserved.
-            </p>
+            <div className="flex items-center gap-2">
+              <img src={tvsLogo} alt="TVS Logo" className="h-6 w-auto" />
+              <p className="text-xs text-muted-foreground">
+                © TVS Hojai, M/s S.D Auto. All rights reserved.
+              </p>
+            </div>
           </div>
         </div>
       </footer>
