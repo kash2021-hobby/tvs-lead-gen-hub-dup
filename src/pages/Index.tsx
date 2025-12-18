@@ -88,7 +88,7 @@ const Index = () => {
               <span className="text-primary-foreground font-bold text-sm">TVS</span>
             </div>
             <div>
-              <h1 className="font-bold text-foreground text-sm">S D TVS Motors Auto</h1>
+              <h1 className="font-bold text-foreground text-sm">TVS Hojai, M/s S.D Auto</h1>
               <p className="text-xs text-muted-foreground">Authorized Dealer</p>
             </div>
           </div>
@@ -281,7 +281,7 @@ const Index = () => {
               Privacy Policy
             </a>
             <p className="text-xs text-muted-foreground">
-              © S D TVS Motors Auto. All rights reserved.
+              © TVS Hojai, M/s S.D Auto. All rights reserved.
             </p>
           </div>
         </div>
