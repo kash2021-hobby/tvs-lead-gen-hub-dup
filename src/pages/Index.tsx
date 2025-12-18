@@ -63,12 +63,25 @@ const Index = () => {
 
     setIsSubmitting(true);
     
-    // Simulate form submission
-    await new Promise((resolve) => setTimeout(resolve, 1500));
+    // Construct WhatsApp message with form data
+    const message = `*New TVS Enquiry*
+    
+*Bike Model:* ${formData.bike}
+*Purchase Timeline:* ${formData.timeline}
+*Name:* ${formData.fullName}
+*Phone:* ${formData.phone}
+*Post Code:* ${formData.postCode || 'Not provided'}`;
+
+    // WhatsApp number (Indian format: 91 + number without spaces)
+    const whatsappNumber = "916001454201";
+    const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+    
+    // Open WhatsApp in new tab
+    window.open(whatsappUrl, '_blank');
     
     toast({
-      title: "Enquiry Submitted Successfully!",
-      description: "Our team will contact you shortly.",
+      title: "Redirecting to WhatsApp",
+      description: "Please send the message to complete your enquiry.",
     });
     
     setIsSubmitting(false);
