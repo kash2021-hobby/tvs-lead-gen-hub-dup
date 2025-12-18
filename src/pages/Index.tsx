@@ -249,7 +249,7 @@ const Index = () => {
             <p className="section-description">
               Click on the blue button below to speak with our showroom team instantly.
             </p>
-            <a href="tel:+919999999999" className="block">
+            <a href="tel:+916001454201" className="block">
               <Button variant="call" size="lg" className="w-full" type="button">
                 <Phone className="w-5 h-5" />
                 Call Us Now
@@ -267,7 +267,7 @@ const Index = () => {
 
       {/* Sticky Call Button */}
       <div className="sticky-bottom md:hidden">
-        <a href="tel:+919999999999" className="block">
+        <a href="tel:+916001454201" className="block">
           <Button variant="call" size="lg" className="w-full animate-pulse-soft">
             <Phone className="w-5 h-5" />
             📞 Call Us Now
